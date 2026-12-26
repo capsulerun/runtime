@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/images/logo-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset=".github/images/logo-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset=".github/images/logo-light.svg" />
+  <source media="(prefers-color-scheme: light)" srcset=".github/images/logo-dark.svg" />
   <img alt="Capsule" src="assets/logo-light.png" width="30%"  />
 </picture>
 
